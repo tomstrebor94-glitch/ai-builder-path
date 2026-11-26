@@ -47,6 +47,7 @@ ENV/
 env/
 .env
 .env.*
+# Un-ignore the template so it can be committed (must come after .env.*)
 !.env.example
 
 # Bank / personal data — never commit real transaction exports

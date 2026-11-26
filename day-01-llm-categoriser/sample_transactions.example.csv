@@ -1,0 +1,18 @@
+Transaction ID,Date,Time,Type,Name,Category,Amount,Currency
+tx_fake_001,2026-10-02,08:14:21,Card payment,EXAMPLE Coffee Co,Eating Out,-3.80,GBP
+tx_fake_002,2026-10-02,18:03:11,Card payment,FAKESTORE Groceries,Groceries,-32.40,GBP
+tx_fake_003,2026-10-03,07:41:02,Card payment,DEMO Buses Ltd,Transport,-2.80,GBP
+tx_fake_004,2026-10-03,12:22:45,Card payment,SAMPLE Sandwich Bar,Eating Out,-6.50,GBP
+tx_fake_005,2026-10-05,09:10:00,Direct Debit,FICTIONAL Energy Co,Bills,-78.00,GBP
+tx_fake_006,2026-10-06,19:47:33,Card payment,PLACEHOLDER Cinema,Entertainment,-14.99,GBP
+tx_fake_007,2026-10-08,11:05:18,Card payment,FAKESTORE Groceries,Groceries,-21.15,GBP
+tx_fake_008,2026-10-10,08:02:09,Faster payment,ACME Payroll Ltd,Income,1850.00,GBP
+tx_fake_009,2026-10-11,16:28:54,Card payment,DUMMY Books Online,Shopping,-12.99,GBP
+tx_fake_010,2026-10-12,13:15:07,Card payment,EXAMPLE Coffee Co,Eating Out,-3.80,GBP
+tx_fake_011,2026-10-14,17:55:41,Card payment,MOCK Rail,Transport,-18.40,GBP
+tx_fake_012,2026-10-15,10:33:12,Card payment,SAMPLE Pharmacy,General,-7.25,GBP
+tx_fake_013,2026-10-17,20:04:28,Card payment,PLACEHOLDER Takeaway,Eating Out,-16.80,GBP
+tx_fake_014,2026-10-18,09:00:00,Faster payment,FAKESTORE Groceries,Groceries,,GBP
+tx_fake_015,2026-10-19,12:48:03,Card payment,DEMO Buses Ltd,Transport,-2.80,GBP
+tx_fake_016,2026-10-21,15:11:36,Card payment,DUMMY Clothes Co,Shopping,-44.00,GBP
+tx_fake_017,2026-10-24,08:29:50,Card payment,EXAMPLE Coffee Co,Eating Out,-3.80,GBP

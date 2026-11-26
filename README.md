@@ -1,18 +1,24 @@
 # AI Builder Path
 
-Self-paced daily projects that take you from Python foundations to shipping AI agents. Built in Cursor, tracked in this repo.
+Self-paced daily projects that take you from a Python-for-AI toolkit to shipping AI agents. Built in Cursor or VS Code — both work on a Mac — and tracked in this repo.
 
 Work at your own pace. There are no week numbers and no deadlines — move faster or slower depending on your free time. Finish a day when you can explain the code, then start the next one.
 
 ## Phases
 
-### Phase 1 — Python for AI builders
+### Phase 1 — Python for AI toolkit
 
-Files, dictionaries, functions, error handling, virtual environments, pandas, calling web APIs with `requests`, and simple command-line tools.
+Not a set of standalone lessons. You already know basic Python, so these are picked up inside the projects as you go:
+
+- Virtual environments (`venv`)
+- Secrets in `.env` (never commit the real file)
+- `requests` and JSON
+- pandas
+- Typing and Pydantic basics
 
 ### Phase 2 — LLM fundamentals
 
-Tokens, context windows, temperature, prompting patterns, structured JSON output, and the cost of each call. You'll build a CLI chatbot, then a transaction categoriser powered by an LLM.
+Tokens, context windows, temperature, prompting patterns, structured JSON output, and the cost of each call. Day 1 is a transaction categoriser powered by an LLM. A CLI chatbot comes later in this phase.
 
 ### Phase 3 — APIs and tool use
 
@@ -36,10 +42,10 @@ Context design, caching, guardrails, cost and latency tuning, and deployment. It
 
 ## How I learn
 
-- I write the core logic myself.
-- I use AI tools as a force multiplier for boilerplate, debugging, and review — not as a replacement for understanding.
-- Every day ends with three "explain it back" questions.
-- Once a week I do a no-AI rebuild of something small.
+- I write the core prompt and the core logic myself first.
+- AI may write boilerplate and some logic, but I must be able to explain every line.
+- Every day ends with three "explain-it-back" questions.
+- Once a week I do a no-AI rebuild of a small piece.
 
 ## Repo convention
 
@@ -59,5 +65,5 @@ Bank CSVs, API keys, and virtual environments are gitignored so they never get c
 
 - `*.csv` — real transaction exports stay on your machine. Put a Monzo export in the day's folder locally; git will ignore it.
 - `*.example.csv` is the exception. Sample files with clearly fake data (like Day 1's `sample_transactions.example.csv`) *are* committed so you can practise without real bank data.
-- `.env` — API keys and other secrets.
+- `.env` — API keys and other secrets. Copy `.env.example` to `.env` and fill it in; `.env.example` is committed, `.env` is not.
 - `.venv/` — your local virtual environment.

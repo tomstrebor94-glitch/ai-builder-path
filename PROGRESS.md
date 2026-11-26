@@ -2,30 +2,30 @@
 
 | Day | Date | Project | Phase | Skills | Status |
 | --- | ---- | ------- | ----- | ------ | ------ |
-| 1 |  | Spending summariser | Phase 1 | csv / dicts / sorted | In progress |
+| 1 |  | LLM transaction categoriser | Phase 2 | API calls / prompting / structured output | In progress |
 
 ## Skills unlocked
 
-### Phase 1 — Python for AI builders
+### Phase 1 — Python for AI toolkit
 
-- [ ] Reading files with `csv.DictReader`
-- [ ] Dictionaries for totals
-- [ ] `sorted()` with a `key`
-- [ ] Turning text into numbers with `float()`
-- [ ] Functions and error handling
-- [ ] Virtual environments
+Picked up inside projects, not as standalone lessons.
+
+- [ ] Virtual environments (`venv`)
+- [ ] Secrets in `.env` / python-dotenv
+- [ ] `requests` and JSON
 - [ ] pandas (`groupby` and friends)
-- [ ] Calling web APIs with `requests`
-- [ ] Simple command-line tools
+- [ ] Typing and Pydantic basics
 
 ### Phase 2 — LLM fundamentals
 
-- [ ] Tokens and context windows
+- [ ] First API call (OpenAI SDK)
+- [ ] System vs user messages
 - [ ] Temperature and prompting patterns
-- [ ] Structured JSON output
-- [ ] Cost of each call
-- [ ] CLI chatbot
+- [ ] Structured JSON output and Pydantic validation
+- [ ] Tokens, context windows, and cost of each call
+- [ ] Batching to cut cost
 - [ ] LLM transaction categoriser
+- [ ] CLI chatbot
 
 ### Phase 3 — APIs and tool use
 
